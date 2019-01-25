@@ -301,4 +301,9 @@
 
 import { AppRegistry } from 'react-native';
 import App from './App';
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
+
 AppRegistry.registerComponent('PushAmz', () => App);
